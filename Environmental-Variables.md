@@ -30,6 +30,10 @@
   - Type: `string`
   - Desc: Connection string of Postgres Database. You can get a free database from elephantsql.com, heroku.com.
 
+### LOG_CHAT_ID: (`required`)
+  - Type: `string`
+  - Desc: A Private Group/Channgel Id where LazyBot will log essential informations,errors.
+
 ### PM_PERMIT_MODE: (`optional`)
   - Type: `string`
   - Desc: PM Permit is a feature to inbox spamming and Unwanted PMs. It replies to the sender to wait for your reply and automatically blocks the sender if he sends more messages than `PM_PERMIT_MAX_WARNS`.
