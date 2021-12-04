@@ -1,6 +1,6 @@
 Welcome to the LazyBot wiki!
 
-- [Environmental Variables](../Environmental-Variables)
+- [Environmental Variables](../wiki/Environmental-Variables)
 - Deploy
-  - [Android](../Deploy--on-Android)
+  - [Android](../wiki/Deploy--on-Android)
 
