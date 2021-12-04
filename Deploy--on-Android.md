@@ -65,7 +65,7 @@ yarn build
 yarn run db
 
 # Run LazyBot
-pm2 run ecosystem.config.js
+pm2 start ecosystem.config.js
 ```
 
 
