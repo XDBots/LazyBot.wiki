@@ -2,7 +2,7 @@ You can deploy LazyBot in Android using **Termux**. Make sure you have installed
 
 > _LazyBot uses [Prisma ORM](https://prisma.io) which doesn't work properly in Android ([prisma issue](https://github.com/prisma/prisma/issues/9968)). But we can make it work by using Debian with the help of [PRoot](https://wiki.termux.com/wiki/PRoot)._
 
-## Steps:
+## Steps
 
 First update packages in Termux. (_Simply press 'enter' if it asks for input._)
 
@@ -14,7 +14,7 @@ apt update && apt upgrade -y
 termux-setup-storage
 ```
 
-Now let's install Debian.
+### Now let's install Debian.
 
 ```bash
 pkg install proot proot-distro -y && proot-distro install debian
@@ -26,7 +26,7 @@ Now that PRoot and Debian are installed, you can start Debian using -
 proot-distro login debian
 ```
 
-Now let's set up the environment.
+### Now let's set up the environment.
 
 ```bash
 apt update && apt upgrade -y
@@ -45,7 +45,7 @@ corepack enable
 yarn global add pm2
 ```
 
-Setup LazyBot ([Available Variables](../wiki/Environmental-Variables))
+### Setup LazyBot ([Available Variables](../wiki/Environmental-Variables))
 
 ```bash
 # Clone and go to LazyBot directory
