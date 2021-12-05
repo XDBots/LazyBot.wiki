@@ -40,9 +40,6 @@ apt-get install -y nodejs
 
 # Enable Yarn Package manager as npm is slow and broken in Android
 corepack enable
-
-# Install PM2 Process Manager.
-yarn global add pm2
 ```
 
 ### Setup LazyBot ([Available Variables](../wiki/Environmental-Variables))
@@ -61,11 +58,8 @@ yarn install
 # Build LazyBot
 yarn build
 
-# Syncronize Database Schema
-yarn run db
-
 # Run LazyBot
-pm2 start ecosystem.config.js
+yarn start
 ```
 
 
