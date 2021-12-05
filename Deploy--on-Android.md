@@ -32,7 +32,7 @@ proot-distro login debian
 apt update && apt upgrade -y
 
 # Install Required Packages & Tools
-apt install git curl openssl build-essential neofetch
+apt install git curl openssl build-essential neofetch speedtest-cli -q -y
 
 # Install NodeJS LTS. (https://github.com/nodesource/distributions#debinstall)
 curl -fsSL https://deb.nodesource.com/setup_16.x | bash -
